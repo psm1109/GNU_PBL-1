@@ -1,0 +1,12 @@
+.profile h2, .account h2, .editor h2 { margin: 0; font-size: 1.1rem; font-weight: 800; }
+.profileHeader, .account { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.profile p { margin: 0; }
+.details { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 0; }
+.details div { min-width: 0; padding: 10px 12px; border: 1px solid #ffffff29; border-radius: 14px; background: #ffffff12; }
+.details dt { color: #e6def5; font-size: .8rem; }
+.details dd { margin: 2px 0 0; overflow-wrap: anywhere; font-weight: 800; }
+.saved { color: var(--lime); font-size: .85rem; }
+.editor { margin-bottom: 16px; }
+.editor h2 { margin-bottom: 12px; }
+.editor fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
+.actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; margin-top: 10px; }

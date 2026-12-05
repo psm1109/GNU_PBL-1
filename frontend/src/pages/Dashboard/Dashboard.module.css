@@ -1,0 +1,288 @@
+.summaryHeader {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: start;
+    gap: 10px;
+}
+
+.period {
+    display: grid;
+    gap: 2px;
+    margin: 0;
+    padding: 6px 10px;
+    border: 1px solid #ffffff30;
+    border-radius: 10px;
+    background: #211a40d9;
+    color: #e9e0ff;
+    font-size: 0.75rem;
+    font-weight: 650;
+    line-height: 1.25;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.period strong {
+    color: #fff;
+    font-size: 0.8rem;
+    font-weight: 800;
+}
+
+.summaryDate {
+    margin: 0 0 3px;
+    color: #ddd0ff;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.summaryDate + h2 {
+    margin: 0;
+    font-size: clamp(0.98rem, 3.9vw, 1.32rem);
+    font-weight: 800;
+    letter-spacing: -0.055em;
+}
+
+.metrics {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin: 0;
+}
+
+.metrics div {
+    min-width: 0;
+    padding: 10px 12px;
+    border: 1px solid #ffffff24;
+    border-radius: 15px;
+    background: #ffffff10;
+}
+
+.metrics dt {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 3px;
+    color: #e6def5;
+    font-size: 0.75rem;
+    font-weight: 650;
+}
+
+.metrics dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+    font-size: clamp(1.24rem, 6vw, 2.3rem);
+    font-weight: 820;
+    letter-spacing: -0.055em;
+    line-height: 1.15;
+}
+
+.metrics small {
+    color: #e6def5;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0;
+}
+
+.stepDot,
+.calorieDot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--lime);
+}
+
+.calorieDot {
+    background: var(--peach);
+}
+
+.week {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 5px;
+}
+
+.week button {
+    display: grid;
+    min-width: 0;
+    min-height: 50px;
+    place-content: center;
+    gap: 1px;
+    padding: 4px 0;
+    border: 1px solid #ffffff1c;
+    border-radius: 12px;
+    background: #ffffff0c;
+    color: #fff;
+    text-align: center;
+}
+
+.week button span {
+    color: #ddd0f5;
+    font-size: 0.67rem;
+    font-weight: 700;
+}
+
+.week button strong {
+    font-size: 0.94rem;
+    line-height: 1.2;
+}
+
+.week button[aria-pressed="true"] {
+    border-color: var(--lime);
+    background: var(--lime);
+    color: #252338;
+    box-shadow: 0 0 13px #d5ff7942;
+}
+
+.week button[aria-pressed="true"] span {
+    color: #424633;
+}
+
+.charts {
+    display: grid;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.steps {
+    --accent: #6547d4;
+    --accent-soft: #ede7ff;
+}
+
+.calories {
+    --accent: #cb5535;
+    --accent-soft: #ffede6;
+}
+
+.cardHeader,
+.chartTitle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.cardHeader {
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.swatch {
+    display: grid;
+    width: 31px;
+    height: 31px;
+    flex: 0 0 auto;
+    place-items: center;
+    border-radius: 10px;
+    background: var(--accent-soft);
+}
+
+.swatch::before {
+    width: 15px;
+    height: 10px;
+    background: var(--accent);
+    clip-path: polygon(0 90%, 33% 45%, 57% 65%, 100% 0, 100% 30%, 57% 98%, 33% 74%, 0 100%);
+    content: "";
+}
+
+.chartCard h2 {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 800;
+    letter-spacing: -0.04em;
+}
+
+.average {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 5px;
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.7rem;
+}
+
+.average strong {
+    color: var(--accent);
+    font-weight: 800;
+}
+
+.chart {
+    display: block;
+    width: 100%;
+    margin-top: 6px;
+    overflow: visible;
+}
+
+.gridLine {
+    stroke: #ebe8f2;
+    stroke-dasharray: 3 3;
+}
+
+.markerLine {
+    stroke: var(--accent);
+    stroke-dasharray: 3 3;
+    opacity: 0.52;
+}
+
+.series {
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 2.75;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.halo {
+    fill: var(--accent);
+    opacity: 0.18;
+}
+
+.point {
+    fill: var(--accent);
+    stroke: #fff;
+    stroke-width: 1.25;
+}
+
+.chart text {
+    fill: #625d75;
+    font-size: 11px;
+    font-weight: 650;
+}
+
+.chart .selectedAxis {
+    fill: var(--accent);
+    font-weight: 800;
+}
+
+.empty {
+    margin: 13px 0 5px;
+    padding: 22px 10px;
+    border-radius: 12px;
+    background: var(--canvas);
+    color: var(--muted);
+    font-size: 0.85rem;
+    text-align: center;
+}
+
+.action {
+    min-height: 44px;
+    padding: 5px 13px;
+    border: 1px solid var(--purple);
+    border-radius: 10px;
+    background: var(--purple);
+    color: #fff;
+    font-weight: 750;
+    white-space: nowrap;
+}
+
+.statusCard {
+    color: var(--muted);
+    font-size: 0.86rem;
+}
+
+@media (min-width: 680px) {
+    .charts {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .chartCard {
+        padding: 17px;
+    }
+}
